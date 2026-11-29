@@ -5,27 +5,6 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:06:12 GMT</lastBuildDate>
-    <item>
-      <title>DatabricksのCRO、ロン・ガブリスコ氏が語る、売上高100万ドル未満から2,000億ドル規模の企業へと拡大する過程で得た10の教訓</title>
-      <link>https://www.saastr.com/top-10-learnings-from-databricks-cro-ron-gabrisko-on-scaling-sales-from-under-1m-to-a-200b-company/</link>
-      <description>ロン・ガブリスコは、DatabricksのARRが100万ドル未満だった頃にCROとして同社に加わった。現在、Databricksの企業価値は2,000億ドルに達し、ARRも数十億ドル規模となっているが、ロンはその全過程を通じて営業部門を率いてきた。 彼は、Monacoの共同創業者であり、Brexの元CROであるサム・ブロンドと共に、ポッドキャスト『SaaStr AI CRO Confidential』に出演し、2024年10月の前回収録以来、営業活動がどのように変化したかについて語りました。 ロンの見解では、優れた営業の根本的な要素は変わらない。すなわち、準備、人間関係、顧客調査、粘り強さ、EQ、そしてI…… (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 28 Nov 2026 15:00:32 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/top-10-learnings-from-databricks-cro-ron-gabrisko-on-scaling-sales-from-under-1m-to-a-200b-company/</guid>
-    </item>
-    <item>
-      <title>「すべきではなかった投資」をいくつか振り返ってみると、ある一つの兆候が際立っています。それは、創業者が自社の分野を10,000％熟知していなかったということです。</title>
-      <link>https://www.saastr.com/looking-back-on-a-few-investments-i-shouldnt-have-made-one-sign-stands-out-the-founders-didnt-know-their-space-10000-cold/</link>
-      <description>振り返ってみると、私がすべきではなかったいくつかの投資について、一つの明確な兆候がありました。それは、彼らが文字通り、自分たちの分野を10,000%熟知していなかったことです。すべての競合他社、すべての市場動向、すべてのプレイヤーについて――そう、プレシード段階であってもです。 最高の創業者は常にそうしている。 — ジェイソン ✨👾SaaStr.Ai✨ レムキン (@jasonlk) 2026年11月4日 (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 28 Nov 2026 15:00:12 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/looking-back-on-a-few-investments-i-shouldnt-have-made-one-sign-stands-out-the-founders-didnt-know-their-space-10000-cold/</guid>
-    </item>
-    <item>
-      <title>AIエージェントに何をさせるべきか、ブレインストーミングするのはやめましょう。オーナーがサポートキューに仕様書を作成させた事例</title>
-      <link>https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/</link>
-      <description>Ownerは、レストラン管理用のエージェント型ソフトウェアを販売しており、売上高は9桁に達し、3桁の成長率を維持しています。要するに、小規模な中小企業向けです。では、彼らはどのように「Owner Agent」を構築したのでしょうか？まずは、数十万件に及ぶサポートチケットを基に開発を開始しました。 「Owner Agent」は約2ヶ月前に一般提供（GA）を開始し、これまでに数万件の会話に対応しており、利用率は前週比で約30％の伸びを見せています。OwnerのAIエージェント部門責任者であるダニエル・テルニャック氏は、その構築プロセスについて『自己改善型エージェントの構築：Owner Agent』という記事にまとめています。（Di... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 28 Nov 2026 15:00:01 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/</guid>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 15:04:25 GMT</lastBuildDate>
   </channel>
 </rss>
