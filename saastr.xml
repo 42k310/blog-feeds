@@ -5,6 +5,13 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:04:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:05:00 GMT</lastBuildDate>
+    <item>
+      <title>あるAI SDRベンダーから、6日間で3通のAI SDRメールが届きました。そのメールにみられる8つの問題点を紹介します。</title>
+      <link>https://www.saastr.com/an-ai-sdr-vendor-sent-me-3-ai-sdr-emails-in-6-days-here-are-8-things-wrong-with-them/</link>
+      <description>私は週に100通以上のAI SDRメールを受け取っています。2027年になろうというのに、その多くは依然としてひどい内容です。AI SDRベンダーから送られてくるAI SDRメールでさえもです。この一連のメールは、そうしたベンダーの中でも最大手の一つから送られてきたものです。 自社製品の見込み客開拓を自社エージェントが行っていたため、どのメールも製品デモを兼ねたものになっていました。6日間で3通のメールが届きましたが、その内容はほぼすべてが間違っていました。 SaaStrでは、アウトバウンドを含め、20体以上のAIエージェントを本番環境で運用しています。私はAIに懐疑的なわけではありません。私がこれを書いているのは、これらの…… (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Fri, 04 Dec 2026 15:00:18 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/an-ai-sdr-vendor-sent-me-3-ai-sdr-emails-in-6-days-here-are-8-things-wrong-with-them/</guid>
+    </item>
   </channel>
 </rss>
