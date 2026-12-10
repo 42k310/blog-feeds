@@ -5,6 +5,27 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:04:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:06:06 GMT</lastBuildDate>
+    <item>
+      <title>HubSpotは1回のミーティングにつき10ドルを請求します。私たちの費用は514ドルでした。そして、1万件のデータを構築するのに1,600時間かかりました：The Agents #020</title>
+      <link>https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/</link>
+      <description>『The Agents』は、AIエージェントを使って実際にビジネスを運営するとどうなるかをテーマにした、私たちの週刊番組です。私たち3人の人間、21体のエージェント、そして1匹の犬が、SaaStrの約2,000万ドル規模のビジネスを運営しています。 毎週、アメリア・ルッテ（当社の最高AI責任者）と私が、何がうまくいっているか、何がうまくいっていないか、そしてそれにかかるコストについてお伝えしています。今週は、エージェントのコストを算出してみました。 1回のミーティングあたりのインバウンドエージェントのコスト、同じ業務をHubSpotの新しい成果ベースのエージェントに任せた場合のコスト、そしてMuseが1分あたり20ドルのLLM呼び出しにどれだけの費用を費やしているかについて取り上げました... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Wed, 09 Dec 2026 20:21:17 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/</guid>
+    </item>
+    <item>
+      <title>エージェントと人間の離反の仕方の違い：エージェントは、誰かが購入する前に商品を選び、何も告げずに去り、めったに戻ってこない</title>
+      <link>https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/</link>
+      <description>SaaStrで20名以上のエージェントを本番環境で運用して学んだ6つの教訓、そして2027年にB2Bベンダーが顧客維持戦略で変えるべきこと過去20年間、B2Bの顧客離脱は予測可能なパターンに従っていました。 熱心な推進役が退職し、新しく就任した副社長が独自のツールを持ち込み、更新時期が到来すると、調達部門がベンダー比較評価を実施し、営業担当者とカスタマーサクセス担当者がそのアカウントの維持に奔走する――といった流れでした。通常、1～2四半期程度の予兆がありました。しかし、顧客側のエージェントが業務を担うようになると、このパターンは崩れてしまいます。 SaaStrでは、3人の人間と20人以上のエージェントが... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Wed, 09 Dec 2026 15:00:22 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/</guid>
+    </item>
+    <item>
+      <title>トークン価格は52倍に、利用額はわずか8.4倍：最新のOpenRouter AIレポートから得られた5つの重要な知見</title>
+      <link>https://www.saastr.com/tokens-up-52x-spend-up-just-8-4x-5-big-learnings-from-the-latest-openrouter-ai-report/</link>
+      <description>OpenRouterは、「State of AI 2026」レポートを公表しました。このレポートは、2025年12月から2026年11月にかけて、数十の研究所および100社以上の推論プロバイダーから収集された、3.13京のトークンと2,090億件のリクエストを網羅しています。 OpenRouterが市場全体を網羅しているわけではありません。そのユーザー層は開発者や多数のモデルを運用するチームに偏っているため、これらの数値は一般的な企業の実情よりも先行している可能性があります。それでもなお、主要なモデル全般にわたる実際のAI利用状況について、最も広範な視点の一つを提供しています。以下に、主な5つの知見を挙げます... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Wed, 09 Dec 2026 13:00:33 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/tokens-up-52x-spend-up-just-8-4x-5-big-learnings-from-the-latest-openrouter-ai-report/</guid>
+    </item>
   </channel>
 </rss>
