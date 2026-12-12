@@ -5,6 +5,20 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:04:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:05:34 GMT</lastBuildDate>
+    <item>
+      <title>当社のAIエージェントが、1日で当会計年度の決算処理を完了させました。以前は2ヶ月かかっていました。（もちろん、人間も引き続き関与していました。）</title>
+      <link>https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/</link>
+      <description>SaaStrの会計年度は11月に終了します。今年、初めて当社の担当者が決算業務を担当しました。彼らは11月の月末決算と通期の決算を1日で完了させました。過去数年間、このプロセスには約2ヶ月を要し、毎回遅れが生じ、それでもミスが発生していました。 10年以上も協力関係にある外部委託のパートタイムCFO兼経理責任者は、これまで通りすべての数値を確認し、承認の署名を行いました。もはや必要がなくなったのは、中堅社員2名でした…… (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Fri, 11 Dec 2026 15:00:30 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/</guid>
+    </item>
+    <item>
+      <title>20VC × SaaStr：ジェンセンの宣誓証言、AIラボ対暗号化、そして「Cognition」の評価額が780億ドルに達した――当社の「Growth IC」より</title>
+      <link>https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/</link>
+      <description>さらに、OpenAIの売上高の数字が読みづらくなった理由、SalesforceがAgentforceのARRを公表しなくなった理由、そしてARRが3,000万ドルで3倍の成長を遂げている企業がタームシートを獲得できない理由について。今週は、ハリー・ステッビングス、ロリー・O’ドリスコル、ジェイソン・レムキンは、今年でも最もニュースが盛りだくさんだった週の出来事を取り上げました。ジェンセン・フアン氏は復帰後初めて宣誓証言を行いました。NSAは、AI研究所が暗号化の基礎となる数学の分野で着実な進歩を遂げていると警告し、ビットコインは売りに押されました。コグニションは780億ドルの資金調達に成功しました。テスラは... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Fri, 11 Dec 2026 13:00:05 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/</guid>
+    </item>
   </channel>
 </rss>
