@@ -5,20 +5,6 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:05:32 GMT</lastBuildDate>
-    <item>
-      <title>当社のAI収益担当副社長を開発するのに、1,600時間かかりました。あなたのチームには、1,600時間もの時間を割ける人はいますか？</title>
-      <link>https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/</link>
-      <description>10Kは、当社のAIによる収益担当副社長です。SaaStrの収益業務の大部分、すなわちスポンサーシップ、契約更新、アウトバウンド営業、顧客奪回、請求書発行、回収、ダッシュボード、そして現在は年末決算までを管理しています。 これが、わずか3人の人間と21体のエージェントで約2,000万ドルの事業を運営できる理由でもあります。10Kの運用コストは月額100ドル未満です。 以前はベンダーに年間8万5千ドルから12万5千ドルを支払って行わせていた多くの業務を、今では自社のエージェントが処理しています。これを見ると、すべてを自社で構築するのは簡単な決断のように思えます。しかし、そうする前に、それには何が必要だったのかを見てみてください。... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/</guid>
-    </item>
-    <item>
-      <title>SaaStr「今週のAIアプリ」：Zamp。1人の税務専門家が12人分の仕事をこなせるようになり、申告に誤りがあった場合はZampが罰金を負担します。</title>
-      <link>https://www.saastr.com/saastr-ai-app-of-the-week-zamp-one-tax-professional-now-does-the-work-of-12-and-zamp-pays-the-penalty-if-it-gets-a-filing-wrong/</link>
-      <description>Zampは、ミスが罰金につながる売上税のコンプライアンス分野において、本番環境でAIエージェントを運用しており、その業務を自社の財務基盤で支えています。同社は12,000以上の管轄区域にわたる独自の税務データを管理し、登録から申告、通知に至るまでの全工程を処理しており、各工程にはAIエージェントに加え、社内の税務・法務の専門家が配置されています。 データ、エージェント、人間によるレビュー、そして実行のすべてを自社で管理しているため、自社が引き起こしたエラーのコストを全額負担することを約束できるのです。その価格体系は以下の通りです... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 12 Dec 2026 12:00:50 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/saastr-ai-app-of-the-week-zamp-one-tax-professional-now-does-the-work-of-12-and-zamp-pays-the-penalty-if-it-gets-a-filing-wrong/</guid>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 15:04:24 GMT</lastBuildDate>
   </channel>
 </rss>
