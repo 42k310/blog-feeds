@@ -5,27 +5,6 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:06:07 GMT</lastBuildDate>
-    <item>
-      <title>今週の「20VC」に関するジェイソンの見解：手間のかからないモデル変更、据え置きの更新、そしてエージェントを築き上げる「5％」の人々</title>
-      <link>https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/</link>
-      <description>さらに深く掘り下げて：今週の木曜日にハリーとロリーをゲストに迎えたエピソードを受けて、私が自身の運営方法、投資方針、そして創業者へのアドバイスにおいて何を変えるかについて。木曜日のまとめ記事では、議論の内容を取り上げました。 この記事では、SaaStrの運営やエージェントの活用、取締役としての経験を通じて私が気づいたことのうち、ポッドキャストでは深く掘り下げられなかった点について解説します。1. 当社の本番環境のエージェントをGeminiのNeonに切り替えたが、違いは全く感じられなかった。先週、Replitチームが当社オフィスを訪れ、当社のエージェントをNeon（Gemini）に移行してくれた... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sun, 13 Dec 2026 17:00:51 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/</guid>
-    </item>
-    <item>
-      <title>2026年の米国の新規株式公開（IPO）総額は過去最高の2,300億ドルに達した。そのうち68％を2社が調達した。IPO件数は36％減少した。</title>
-      <link>https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/</link>
-      <description>ダン・プリマック氏は最近、相反する方向を示す2つの数字を投稿した。スペースXとアンソロピックのおかげで、米国のIPO調達額は前年比5倍以上増の2,300億ドルと、過去最高を記録した。 一方で、新規上場した企業の数は36％減少した。最も多くの賛同を集めたコメントでは、取締役会がこの記録を「売却ではなくIPOが可能である」という証拠として挙げるだろうと予測しつつ、2026年にはほとんどのソフトウェア企業がIPOを実現できるとは考えにくいと指摘していた。私もその意見に同意する。2つの時価総額1兆ドル規模の企業の上場によって牽引された、史上最高の資金調達額という年は、まさに…… (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sun, 13 Dec 2026 15:00:15 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/</guid>
-    </item>
-    <item>
-      <title>B2B企業において、リモート勤務の営業担当者を採用することのデメリットは何ですか？</title>
-      <link>https://www.saastr.com/what-is-the-disadvantage-of-hiring-remote-sales-reps-for-a-saas-company/</link>
-      <description>一般的に、こうした課題は、リモートエンジニアリング、リモートサポート、あるいはリモートでのあらゆる業務を行うチームに共通するものです。遠隔地において、真に効果的で適切なマネジメントを実現できるのでしょうか？ 一般的に、リモートチームでは2つの管理上の課題に直面します。1つは、リモート拠点では管理職の人材プールが狭いことが多いこと。もう1つは、優秀なマネージャーの多くが本社での勤務を希望するため、チームを率いる十分なリーダーシップが欠如し、効果的に規模を拡大できないことです。ほとんどのスタートアップ、つまり大多数の企業にとって、これは…… (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sun, 13 Dec 2026 13:00:38 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/what-is-the-disadvantage-of-hiring-remote-sales-reps-for-a-saas-company/</guid>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 15:04:26 GMT</lastBuildDate>
   </channel>
 </rss>
