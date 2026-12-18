@@ -5,6 +5,27 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:04:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:06:06 GMT</lastBuildDate>
+    <item>
+      <title>20VC × SaaStr：MetaがInstinctを締め出し、OpenAIは予想を42％下回り、そして私が2027年に人間中心のソフトウェアに投資しない理由</title>
+      <link>https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/</link>
+      <description>さらに：時価総額250億ドルのClickHouse、70億ドルのExa、37.5億ドルのRogo、CrowdStrikeで面談の予約が取れない理由、そしてAdobeが中核事業の成長率をゼロに導く――今週、各プラットフォームがエージェントを締め出し始めた。 MetaはWhatsAppから競合他社を排除し、GoogleはGmailの新しいルールを設定し、OpenAIは音声でMac全体を操作できるエージェントをリリースした。一方、HashiCorpは5日以上サービス停止状態に陥り、数百万人が401(k)にアクセスできず、Nvidiaは火曜日の終値が前日の半値で… (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Thu, 17 Dec 2026 16:44:19 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/20vc-x-saastr-meta-locks-out-instinct-openai-misses-by-42-and-why-i-wont-invest-in-human-centric-software-in-2027/</guid>
+    </item>
+    <item>
+      <title>年間売上高80億ドル規模のDatabricksから得られた5つの興味深い知見：70％の成長、2,360億ドルの企業価値、そしてSnowflakeが差を縮めている</title>
+      <link>https://www.saastr.com/5-interesting-learnings-from-databricks-at-8-billion-in-run-rate-70-growth-a-236b-valuation-and-snowflake-closing-the-gap/</link>
+      <description>Databricksは、売上高のランレートが80億ドルを突破し、前年同期比で70％以上増加したほか、企業価値2,360億ドルで40億ドルの資金調達を行っている。 ちょうど1年前の同日、売上高は48億ドルで55％以上の成長率を示し、企業価値は1,340億ドルでした。つまり、12ヶ月間で売上高が32億ドル、企業価値が1,020億ドル増加したことになります。 とはいえ、8月以降、成長率は鈍化した一方で、Snowflakeの成長は加速した。それでも投資家はより高い倍率で評価した。#1. 成長率は80％超から70％超へと鈍化したが、Databricksは依然として約1ドル増... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Thu, 17 Dec 2026 15:00:56 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/5-interesting-learnings-from-databricks-at-8-billion-in-run-rate-70-growth-a-236b-valuation-and-snowflake-closing-the-gap/</guid>
+    </item>
+    <item>
+      <title>Criteoは、売上高の0.7倍、EBITDAの3.7倍という倍率で売却される見込みで、顧客数は16,700社に上る。これが、成長していないことによる代償だ。</title>
+      <link>https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/</link>
+      <description>AppLovinは、Criteoに対し、1株あたり27.50ドルの拘束力のある現金による買収提案を行った。これは、株式価値で約15億ドル、現金控除後の純額で12億ドルに相当する。Criteoはアドテック企業であるため、これはB2Bソフトウェアの範疇からは少し外れる。 しかし、企業向けに販売を行っており、堅調な収益性を誇っています。同社自身の提出書類によると、過去12ヶ月間の業績は以下の通りです： 売上高：約18億ドル　広告在庫の支払いを差し引いた純売上高（Criteoではこれを「Contribution ex-TAC」と呼ぶ）：約10億8,000万ドル　調整後EBITDA：約3億2,300万ドル　フリーキャッシュフロー：1億3,400万ドル　顧客数：16,703社... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Thu, 17 Dec 2026 13:00:02 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/criteo-is-selling-for-0-7x-revenue-and-3-7x-ebitda-with-16700-customers-thats-the-price-of-not-growing/</guid>
+    </item>
   </channel>
 </rss>
