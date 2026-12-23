@@ -5,27 +5,6 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:06:07 GMT</lastBuildDate>
-    <item>
-      <title>20VC × SaaStr：2026年スタートアップ・アワード。カープ対ダリオ、スノーフレークの復活、そして私たちが利用した中で最高のB2Bエージェントが、自社開発のものだった理由</title>
-      <link>https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/</link>
-      <description>さらに：アシュトン・カッチャーが「今年のベンチャーキャピタリスト」に選出、AIの年においてアップルがNVIDIAを凌駕、そしてアレクサンドル・ワンへの謝罪。今年の最後の番組で、ハリーはニュースを省略し、授賞式を開催した。「最優秀創業者」「ブレイクアウト」「カムバック」「投資家」「製品」「サプライズ」など、いくつかの部門を設けた。私たちはそれぞれ独自の候補を挙げた。 予想以上に意見が分かれたが、ハリーは少なくとも1つの部門を完全に独占してしまった。受賞者とその理由を以下に紹介する。1. 年間最優秀創業者：私はカープとザック、ロリーはダリオ、ハリーはパラントア... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Tue, 22 Dec 2026 15:35:27 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/</guid>
-    </item>
-    <item>
-      <title>5つのAIエージェントを用いて、1,436のB2Bアプリを評価しました。その大半は、今後登場するであろう買い手のニーズに合わせて設計されていません。</title>
-      <link>https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/</link>
-      <description>SaaStrは現在、エージェントによって運営されています。スタッフは人間3名、エージェント21名で、今年の売上高は約60％増加しました。当社のAI収益担当副社長「10K」は、スポンサーシップ、契約更新、アウトバウンド営業、請求書発行、回収業務、ニュースレターの配信を担当しています。また、ソフトウェアの購入決定や、購入を見送る判断も行います。 そこで私たちは、ある単純な疑問を投げかけました。「実際の収益業務を担うAIエージェントが買い手である場合、B2Bソフトウェア市場全体は実際にはどのような姿をしているのか？」。その疑問は今や実用化された製品となっています。その名は「Ask10K」で、ask10k.ai で利用可能です。5つの独立したAI... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Tue, 22 Dec 2026 15:00:57 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/</guid>
-    </item>
-    <item>
-      <title>Congaは第4四半期に13日間サービス停止に陥った。これは、6週間の間に停止された23のSalesforce連携機能のうちの1つだった。</title>
-      <link>https://www.saastr.com/conga-went-dark-for-13-days-in-q4-it-was-one-of-23-salesforce-integrations-shut-off-in-six-weeks/</link>
-      <description>多くのB2B企業が、見積書や契約書の管理にCongaを利用しています。同社の顧客数は1万社以上にのぼり、その中にはフォーチュン100企業の半数以上が含まれており、年間で約4,600万件の見積書と700万件の契約書を処理しています。 11月25日、感謝祭の前日、Congaは自社のネットワークに侵入者がいることを発見しました。同社は製品をオフラインにし、Salesforceに通知したところ、Salesforceは全顧客に対してCongaの連携アプリを無効化しました。文書作成製品である「Conga Composer」は、12月8日まで利用できない状態が続きました。Congaは… (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Tue, 22 Dec 2026 13:00:45 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/conga-went-dark-for-13-days-in-q4-it-was-one-of-23-salesforce-integrations-shut-off-in-six-weeks/</guid>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 15:04:24 GMT</lastBuildDate>
   </channel>
 </rss>
