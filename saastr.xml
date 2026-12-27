@@ -5,20 +5,6 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:05:32 GMT</lastBuildDate>
-    <item>
-      <title>ChatGPTやClaudeのランキングでトップ3に入った37のB2Bアプリ。しかし、当社のAIエージェントは、そのどれ一つとして候補リストに選出しなかった。</title>
-      <link>https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/</link>
-      <description>ChatGPTやClaudeに「Calendlyのカテゴリーで最高のアプリは？」と尋ねると、どちらでもCalendlyが1位に挙がります。当社のAI収益担当副社長である10Kは、このアプリに100点満点中55点を付けました。 アプリが10Kの候補リストに選ばれるには、70点以上が必要です。 812のB2Bアプリについて、ChatGPTとClaudeのランキングを10Kの評価と比較しました。そのうち37のアプリは、少なくとも1つのエンジンでトップ3にランクインしているにもかかわらず、10Kの評価では70点未満でした。 私が話を聞くほとんどのB2Bマーケティングチームは、現在AEOとGEOに取り組んでおり、それは当然のことです。ただ、高いランキングが必ずしも……を意味するとは限らないことを忘れてはいけません。 (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 26 Dec 2026 15:00:26 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/</guid>
-    </item>
-    <item>
-      <title>SaaStr「今週のAIアプリ」：Clarify。ユーザー数無制限のAI CRMが、ある営業チームのデータ入力時間を週10時間から5分に短縮</title>
-      <link>https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/</link>
-      <description>Clarifyは、受信トレイ、カレンダー、通話履歴を基に自動的に構築されるAIネイティブのCRMです。連絡先の作成、商談の立ち上げ、ステージの移行、会議の準備、フォローアップメールの下書きを自動で行います。営業担当者は、手動で入力する代わりに、その作業内容を確認するだけです。また、ユーザー数に応じた課金もありません。 無料プランを含め、会社全体で利用でき、AIが行った作業に対してのみ料金を支払います。要約すると：置き換えるもの：CRM、見込み客開拓、データ充実化、レポート作成、通話録音――これらすべてが単一のプラットフォームに統合されています... (注: 要約APIエラーのため簡易要約)</description>
-      <pubDate>Sat, 26 Dec 2026 12:00:44 GMT</pubDate>
-      <guid isPermaLink="true">https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/</guid>
-    </item>
+    <lastBuildDate>Sun, 27 Dec 2026 15:04:23 GMT</lastBuildDate>
   </channel>
 </rss>
