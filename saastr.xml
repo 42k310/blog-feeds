@@ -5,6 +5,27 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:04:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:06:05 GMT</lastBuildDate>
+    <item>
+      <title>御社のエージェントが、次なるベンダーを選定します。ほとんどのベンダーは、その準備ができていません。</title>
+      <link>https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/</link>
+      <description>先月、グラノーラ本社で、100名以上のGTMリーダーが集まる会場にて、私たちはAI担当の収益担当副社長に対し、「グラノーラを買収すべきか」と尋ねました。生放送で。しかも、グラノーラの営業担当副社長が私のすぐ隣に座っている中で。10Kの答えは、「良い製品だ」でした。 「ボットが会議に参加することはなく、対面でのミーティングには適しており、SalesforceよりもHubSpotとの連携が優れている。しかし、現時点では何も置き換えないでほしい。待ってほしい」。グラノーラチームは、その週に新リリースが予定されていると伝えてきました。担当営業担当者はすでに「待つように」と伝えてくれていました。優秀な営業担当者は…… (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Wed, 30 Dec 2026 16:10:08 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/</guid>
+    </item>
+    <item>
+      <title>サイバーセキュリティが今年のB2B業界の注目トピックとなった：平均株価は66％上昇した。一方、ソフトウェアは9％下落した。</title>
+      <link>https://www.saastr.com/cyber-was-the-b2b-story-of-the-year-the-average-stock-is-up-66-software-is-down-9/</link>
+      <description>2026年は、上場ソフトウェア企業の多くにとって厳しい年となりました。大手ソフトウェアETFであるIGVは約9％下落しています。一方、サイバーセキュリティ業界は過去最高水準の好成績を収めました。12月14日時点で上場している16社のサイバーセキュリティ企業を調査したところ、平均で66％の上昇を記録しています。 中央値も66％でした。5社が2倍以上に上昇し、下落したのは1社のみでした。パロアルト・ネットワークス：+134％ オクタ：+127％ テナブル：+122％ フォーティネット：+112％ センチネルワン： +102％ クラウドストライク：+94％ ネットスコープ：+87％ クォリス：+75％ クラウドフレア：+58％ ヴァロニス：+52％ ルブリック：+30％ ラップ... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Wed, 30 Dec 2026 15:00:44 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/cyber-was-the-b2b-story-of-the-year-the-average-stock-is-up-66-software-is-down-9/</guid>
+    </item>
+    <item>
+      <title>8体のAIエージェントが2,135本のB2Bアプリを評価しました。そのうち「購入推奨」と評価されたのはわずか23本でした。</title>
+      <link>https://www.saastr.com/we-had-8-ai-agents-grade-2135-b2b-apps-only-23-got-a-buy/</link>
+      <description>私たちが「Ask10K」を立ち上げたのは、SaaStrで調達するほぼすべてのものを、現在当社のエージェントたちが選定しているからです。彼らはベンダーを探し、ドキュメントを読み、APIをテストし、どの製品を選ぶべきかを私たちに提案してくれます。そこで、彼らにすべての製品を評価してもらい、その評価結果を公開することにしました。現在、2,135個のB2Bアプリを評価済みです。 「購入推奨」となるには、100点満点中平均85点以上が必要です。この基準を満たしたのはわずか23アプリ、約1％に過ぎません。トップ10は以下の通りです：Stripe： 93 GitHub：90 Anthropic：90 Claude Code：89 Cloudflare：89 OpenAI：87 1Password：87 AWS：87 PostHog：87 Ramp：87 その他の「購入推奨」13社はR... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Wed, 30 Dec 2026 13:00:53 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/we-had-8-ai-agents-grade-2135-b2b-apps-only-23-got-a-buy/</guid>
+    </item>
   </channel>
 </rss>
