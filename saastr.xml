@@ -5,6 +5,27 @@
     <link>https://42k310.github.io/blog-feeds/</link>
     <description>SaaStr Blogの記事を日本語に要約したフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:04:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:06:06 GMT</lastBuildDate>
+    <item>
+      <title>2026年の「SaaSpocalypse」は実際に起きた。サイバーセキュリティ業界がそれを隠蔽したのだ。</title>
+      <link>https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/</link>
+      <description>ソフトウェア関連指数は2026年、まずまずのパフォーマンスを示した。クラウドETFのWCLDは約27％上昇した。大手ソフトウェアETFのIGVは、厳しい第1四半期を経て、ほぼ横ばいで終了した。ほとんどのB2B企業は、それよりもはるかに悪い結果に終わった。 Yahoo FinanceがIGVから12銘柄のサイバーセキュリティ関連株を除外したところ、残りの銘柄は約20％下落していた。2026年の成績表 企業名 2026年の株価変動率 Okta +194% Palo Alto Networks +184% Fortinet +171% CrowdStrike +132% Cloudflare +77% Snowflake +40% Twilio +24% Atlassian -21% Salesforce -42% Adobe -42% Servic... (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Fri, 01 Jan 2027 16:00:23 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/</guid>
+    </item>
+    <item>
+      <title>2027年にベンダーに対して絶対にしない4つのこと：ログイン不要、年間契約なし、信頼を証明するまでは信頼しない、そして「電話で話そう」と言わない</title>
+      <link>https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/</link>
+      <description>SaaStrの2027年度ベンダー予算が確定しましたが、昨年とは大きく異なっています。SaaStrでは、3人の人間と20人以上のAIエージェントが本番環境で稼働しています。 これらのエージェントは、当社のソフトウェアスタックにおける日常業務の大部分——アウトバウンド、インバウンド、データエンリッチメント、コンテンツ運用、イベント運用——を担っています。私たちが利用料を支払っているツールのほとんどにおいて、現在ではエージェントが主なユーザーとなっています。このことから、2027年のベンダーに対して4つのルールを定めます。 多くのベンダーは、これらを満たせないでしょう。1. 私はログインしません。絶対に。優れたMCPが必要です。もし当社のエージェントが…… (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Fri, 01 Jan 2027 15:00:01 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/</guid>
+    </item>
+    <item>
+      <title>AIエージェントが評価した「B2Bアプリトップ100」にランクインした25のスタートアップ</title>
+      <link>https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/</link>
+      <description>トップ100にランクインした25社のスタートアップと、その総合順位およびスコアは以下の通りです： #9 PostHog：87 #10 Ramp：87 #11 Replit：87 #13 Linear：86 #14 Resend： 86 #19 ClickHouse: 85 #20 Clay: 85 #22 Exa: 85 #23 ElevenLabs: 85 #26 RevenueCat: 84 #27 Supabase: 84 #28 Temporal: 84 #29 Tailscale: 84 #31 Rippling: 84 #33 Mercury: 84 #36 Axiom: 84 #39 LiveKit: 83 #40 Upstash: 83 #41 GrowthBook: 83 #43 n8n: 83 #48 Semgrep: 83 #49 Hatchet: 83 #52 Ashby: 82 #53 Modal: 82 #55 Abridge: 82 これらはすべて...に設立されました。 (注: 要約APIエラーのため簡易要約)</description>
+      <pubDate>Fri, 01 Jan 2027 13:00:58 GMT</pubDate>
+      <guid isPermaLink="true">https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/</guid>
+    </item>
   </channel>
 </rss>
